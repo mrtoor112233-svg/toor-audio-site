@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mrtoor112233-svg.github.io/toor-audio-site/sitemap.xml
