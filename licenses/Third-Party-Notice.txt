@@ -1,0 +1,7 @@
+Equalizer APO 1.4.2
+Copyright belongs to the Equalizer APO contributors.
+Distributed under the GNU General Public License version 2.
+Its original x64 installer and matching source archive are bundled in the
+TOOR AUDIO installer and source folder.
+Official release and source
+https://sourceforge.net/projects/equalizerapo/files/1.4.2/
